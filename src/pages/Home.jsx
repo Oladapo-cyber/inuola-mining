@@ -40,11 +40,18 @@ const Home = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <button className="px-8 py-4 bg-gradient-to-r from-[#D4AF37] to-[#AA8C2C] text-slate-900 font-bold rounded hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] transition-all duration-300 flex items-center gap-2">
+              <a
+                href="/INUOLA-MINING-BROCHURE.pdf"
+                download="Inuola-Investor-Brochure.pdf"
+                aria-label="Download Inuola investor brochure (PDF)"
+                className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-[#D4AF37] to-[#AA8C2C] text-slate-900 font-bold rounded hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] transition-all duration-300"
+                rel="noopener noreferrer"
+              >
                 <Download size={20} />
                 <span>Investor Brochure</span>
-              </button>
-              <Link 
+              </a>
+
+              <Link
                 to="/contact"
                 className="px-8 py-4 glass-panel text-white font-medium rounded hover:bg-white/10 transition-all duration-300 flex items-center gap-2"
               >
