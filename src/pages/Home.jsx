@@ -11,8 +11,8 @@ const Home = () => {
         {/* Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src={IMAGES.heroBg} 
-            alt="Namibian Landscape" 
+            src={IMAGES.heroBg}
+            alt="Namibian Landscape"
             className="w-full h-full object-cover scale-105 animate-[pulse_10s_ease-in-out_infinite]"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-slate-900/80 via-slate-900/60 to-slate-900"></div>
